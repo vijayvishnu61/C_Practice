@@ -123,7 +123,7 @@ int main()
 		printf("Enter 6: Reverse list\n");
 		printf("Enter 7: Detect loop\n");
 		printf("Enter 8: Search node\n");
-       		printf("Enter 9: Display list\n");
+       	printf("Enter 9: Display list\n");
 		printf("Enter 0: Exit\n");
 		scanf("%d",&n);
 		switch(n)
